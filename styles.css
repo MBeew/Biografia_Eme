@@ -1,0 +1,39 @@
+body{
+font-family: "Times New Roman", serif;
+background-color:#111;
+color:#e5e5e5;
+}
+
+.banner{
+background: linear-gradient(135deg,#1a0005,#3b0008,#6e0012);
+min-height:90vh;
+}
+
+h2{
+color:#b11226;
+}
+
+.card{
+background:#1e1e1e;
+color:white;
+border:none;
+}
+
+.card:hover{
+transform:scale(1.05);
+transition:0.3s;
+}
+
+img{
+transition:0.3s;
+}
+
+img:hover{
+transform:scale(1.05);
+}
+
+.timeline li{
+background:#2b2b2b;
+color:white;
+border-left:4px solid #b11226;
+}
